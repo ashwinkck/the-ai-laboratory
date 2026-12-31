@@ -7,13 +7,8 @@ URL = "http://localhost:11434/api/chat"
 MODEL = "qwen2.5:3b"
 
 prompt = """
-    A machine has 3 sensors.
-    Sensor A detects temperature.
-    Sensor B detects pressure.
-    Sensor C detects humidity.
-
-    Design a simple rule-based system to identify abnormal environmental conditions
-
+    Write a Python implementation of gradient descent from scratch using Numpy.
+    Explain each mathematical operation
     """
 
 payload = {
