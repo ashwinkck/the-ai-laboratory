@@ -6,7 +6,7 @@ URL = "http://localhost:11434/api/chat"
 
 MODEL = "qwen2.5:3b"
 
-prompt = "Explain how neural networks learn."
+prompt = "Explain backpropagation mathmatically."
 
 payload = {
     "model": MODEL,
