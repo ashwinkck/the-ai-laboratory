@@ -6,7 +6,15 @@ URL = "http://localhost:11434/api/chat"
 
 MODEL = "qwen2.5:3b"
 
-prompt = "Explain backpropagation mathmatically."
+prompt = """
+    A machine has 3 sensors.
+    Sensor A detects temperature.
+    Sensor B detects pressure.
+    Sensor C detects humidity.
+
+    Design a simple rule-based system to identify abnormal environmental conditions
+
+    """
 
 payload = {
     "model": MODEL,
