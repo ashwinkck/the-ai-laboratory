@@ -5,3 +5,6 @@ we are getting 4 important things:
 2) Token pieces
 3) Token IDs
 4) Total tokens
+
+
+so Text → Tokens → Token IDs (the flow of llm)
