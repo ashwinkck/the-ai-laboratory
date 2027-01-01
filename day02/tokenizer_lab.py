@@ -29,3 +29,9 @@ print(token_ids)
 
 print("\nTotal tokens:")
 print(len(token_ids))
+
+# Reconstruct the original text
+decoded_text = tokenizer.decode(token_ids)
+
+print("\nDecoded text:")
+print(decoded_text)
