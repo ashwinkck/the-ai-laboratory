@@ -7,4 +7,4 @@ we are getting 4 important things:
 4) Total tokens
 
 
-so Text → Tokens → Token IDs (the flow of llm)
+so Text → Tokens → Token IDs (the flow of llm...)
